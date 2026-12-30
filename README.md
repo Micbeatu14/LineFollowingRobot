@@ -2,7 +2,7 @@
 
 HCS12 assembly for a two-motor robot that follows a line using five light sensors. When its front bumper hits something, it backs up, turns and looks for the line again.
 
-**Built:** 2025, for a university microprocessor course. It targets the Freescale MC9S12C32.
+**Built:** Fall 2025, for a university microprocessor course. It targets the Freescale MC9S12C32.
 
 ## How it works
 
