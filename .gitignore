@@ -1,0 +1,9 @@
+bin/
+*.abs
+*.s19
+*.sx
+*.phy
+*.o
+*.dbg
+*.lst
+*.map
